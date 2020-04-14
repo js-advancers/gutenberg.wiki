@@ -1,4 +1,4 @@
-## # Welcome to the Creat Blocks CLI wiki!
+## Welcome to the Creat Blocks CLI/Gutenberg wiki!
 
 ## Notes from April 11th, 2020
 
